@@ -1,0 +1,55 @@
+flowchart TB
+    SRC["186 лент<br/>RSS / Atom / RDF, sitemap"]
+
+    subgraph D1["День 1 · сбор раз в час"]
+        direction LR
+        COL["collector ⏸<br/>readability · lingua<br/>1 запрос/с на сайт"] --> ART[("articles<br/>8 664")]
+    end
+
+    subgraph D2["День 2 · векторы и истории"]
+        direction LR
+        EMB["embed ✅<br/>qwen3-embedding:0.6b"] --> VEC[("embeddings")]
+        VEC --> PAIRS["pairs sample ✅<br/>50 пар"]
+        PAIRS --> DEV(["разработчик"])
+        DEV -. "yes / no" .-> LBL[("labels")]
+        LBL --> CAL["pairs calibrate ✅<br/>порог 0,93"]
+        CAL -- порог --> CLU["cluster ✅<br/>центр истории, 72 ч"]
+        VEC --> CLU
+        CLU --> STO[("stories<br/>223 с 2+ источниками")]
+        STO -- "120 историй" --> EXT["extract ⏸<br/>qwen3.5:9b-q4_K_M<br/>3–5 фактов с цитатами"]
+        EXT --> EXF[("extractions")]
+    end
+
+    subgraph D3["День 3 · пересказ и судья ⏳"]
+        direction LR
+        SUM["summarize<br/>qwen3.6:27b-q4_K_M"] --> QC["проверка цитат<br/>код"]
+        QC --> TR["translate<br/>qwen3.5:9b · en / be / ru"]
+        TR --> JDG["judge<br/>gemma3:12b"]
+        JDG --> STM[("summaries +<br/>statements")]
+    end
+
+    subgraph D45["Дни 4–5 ⏳"]
+        direction LR
+        LAB["ручная разметка<br/>200 историй · 300 утверждений"] --> REP["метрики и стоимость<br/>отчет: дальше или назад"]
+    end
+
+    subgraph OLL["Модели · локально на M1 Pro"]
+        direction LR
+        METER["ollamameter :11433<br/>учет токенов"] --> OLLAMA["Ollama :11434"]
+        METER --> USAGE[("ollama-usage.db")]
+        LLM[("llm_calls")]
+        BAR["SwiftBar"]
+        USAGE --> BAR
+    end
+
+    SRC --> COL
+    ART --> EMB
+    ART --> EXT
+    EXF --> SUM
+    STM --> LAB
+    LLM --> REP
+
+    D2 -. "вызовы моделей" .-> METER
+    D3 -. "вызовы моделей" .-> METER
+    D2 -. журнал .-> LLM
+    D3 -. журнал .-> LLM

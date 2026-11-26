@@ -1,0 +1,31 @@
+name,group,site,feed
+LRT English,LT,https://www.lrt.lt/en,
+Delfi LT,LT,https://www.delfi.lt,
+15min,LT,https://www.15min.lt,
+LSM English,LV,https://eng.lsm.lv,
+Delfi LV,LV,https://www.delfi.lv,
+ERR News,EE,https://news.err.ee,
+Postimees,EE,https://news.postimees.ee,
+Novinky,CZ,https://www.novinky.cz,
+iROZHLAS,CZ,https://www.irozhlas.cz,
+Digi24,RO,https://www.digi24.ro,
+NOS,NL,https://nos.nl,https://feeds.nos.nl/nosnieuwsalgemeen
+SVT,SE,https://www.svt.se,https://www.svt.se/nyheter/rss.xml
+Yle News,FI,https://yle.fi/news,https://yle.fi/rss/news
+NRK,NO,https://www.nrk.no,https://www.nrk.no/toppsaker.rss
+Zerkalo,BY,https://news.zerkalo.io,
+Svaboda,BY,https://www.svaboda.org,
+Belsat,BY,https://belsat.eu,
+Euroradio,BY,https://euroradio.fm,
+Pozirk,BY,https://pozirk.online,
+Kyiv Independent,UA,https://kyivindependent.com,
+Ukrainska Pravda,UA,https://www.pravda.com.ua,
+Meduza English,RU,https://meduza.io/en,
+Novaya Gazeta Europe,RU,https://novayagazeta.eu,
+Notes from Poland,PL,https://notesfrompoland.com,
+Balkan Insight,EU,https://balkaninsight.com,
+Politico Europe,EU,https://www.politico.eu,
+EUobserver,EU,https://euobserver.com,
+Euractiv,EU,https://www.euractiv.com,
+Carnegie Politika,EU,https://carnegieendowment.org/russia-eurasia/politika,
+Bellingcat,EU,https://www.bellingcat.com,

@@ -1,0 +1,29 @@
+name,group,site,feed
+NYT,world,https://www.nytimes.com,https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+AP,world,https://apnews.com,
+Guardian,world,https://www.theguardian.com,https://www.theguardian.com/world/rss
+FT,world,https://www.ft.com,https://www.ft.com/world?format=rss
+Reuters,world,https://www.reuters.com,
+DW,world,https://www.dw.com/en,https://rss.dw.com/rdf/rss-en-all
+Spiegel,world,https://www.spiegel.de/international,https://www.spiegel.de/international/index.rss
+Le Monde,world,https://www.lemonde.fr/en,https://www.lemonde.fr/en/international/rss_full.xml
+El País,world,https://english.elpais.com,https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada
+ANSA,world,https://www.ansa.it/english,https://www.ansa.it/english/news/english_nr_rss.xml
+EuroNews,world,https://www.euronews.com,https://www.euronews.com/rss?level=theme&name=news
+Gazeta,world,https://wyborcza.pl,
+Rzeczpospolita,world,https://www.rp.pl,https://www.rp.pl/rss_main
+Hvylya,world,https://hvylya.net,https://hvylya.net/feed
+Xinhua,world,https://english.news.cn,https://english.news.cn/rss/worldrss.xml
+Bloomberg,world,https://www.bloomberg.com,https://feeds.bloomberg.com/politics/news.rss
+Reasons to be Cheerful,positive,https://reasonstobecheerful.world,https://reasonstobecheerful.world/feed/
+Anthropocene,positive,https://www.anthropocenemagazine.org,https://www.anthropocenemagazine.org/feed/
+Vox Future Perfect,positive,https://www.vox.com/future-perfect,https://www.vox.com/rss/future-perfect/index.xml
+Works in Progress,positive,https://worksinprogress.co,
+The Progress Network,positive,https://theprogressnetwork.org,https://theprogressnetwork.org/feed/
+The Marginalian,positive,https://www.themarginalian.org,https://www.themarginalian.org/feed/
+Scope of Work,positive,https://www.scopeofwork.net,
+MIT Technology Review,positive,https://www.technologyreview.com,https://www.technologyreview.com/feed/
+REFORM.news,belarus,https://reform.news,
+Plan B,belarus,https://planbmedia.io,
+Nasha Niva,belarus,https://nashaniva.com,
+REFORM.news (be),belarus,https://reform.news/be/,https://reform.news/be/feed/
